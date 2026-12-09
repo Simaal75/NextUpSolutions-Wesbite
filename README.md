@@ -1,0 +1,1 @@
+# NextUp Solutions LLC\n\nSupplier-facing wholesale electronics website. Built with HTML, CSS, and JavaScript. Open index.html or serve the folder with a static web server. The quote form opens an email draft addressed to the public business email; it does not transmit or store user data.\n\nDeploy to Vercel using the Other framework preset and no build command.\n
