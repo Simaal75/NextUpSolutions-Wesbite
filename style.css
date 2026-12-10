@@ -102,3 +102,25 @@ footer { background:#faf8fc; border-top:1px solid var(--line); padding:24px 0; }
   .purchase-note,form { padding:20px; } .footer-inner { flex-direction:column; align-items:flex-start; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Subtle product illustrations and softly tinted sections. */
+body { background:#fcfaf7; }
+.header { background:#fffdf8; }
+.hero { background:#ede3fb; }
+.purchase-note { background:#fffaf0; }
+.note-title { display:flex; align-items:center; justify-content:space-between; gap:14px; }
+.note-title svg { width:43px; height:43px; flex:0 0 43px; color:#9475bc; }
+.inventory { background:#f9f5fe; }
+.buy-grid { background:#fffdf8; border-color:#e0d6ed; }
+.buy-item { border-color:#e0d6ed; }
+.buy-item:nth-child(even) { background:#faf6ff; }
+.buy-icon { display:inline-grid; place-items:center; width:51px; height:51px; margin-bottom:13px; background:#eee3fa; color:#694594; border-radius:8px; }
+.buy-icon svg { width:35px; height:35px; }
+.buy-item:nth-child(2n) .buy-icon { background:#fff0ab; }
+.about { background:#f0e7fa; }
+.process { background:#fffaf0; }
+.faq { background:#f8f4fc; }
+.quote { background:#e9dcf8; }
+form { background:#fffdf8; }
+footer { background:#e3d7f5; }
+@media(max-width:650px) { .buy-item:nth-child(even) { background:#faf6ff; } }
