@@ -74,12 +74,14 @@
   <section class="section quote" id="quote">
     <div class="wrap quote-grid">
       <div><h2>Get in touch.</h2><p>Have products available? Send us your list and we'll review it with you.</p><div class="contact"><span>Email</span><a href="mailto:nextupllc029@gmail.com">nextupllc029@gmail.com</a></div><div class="contact"><span>Location</span>California, United States</div></div>
-      <form id="quote-form">
+      <form id="quote-form" method="post" action="/api/inquiry">
         <h3>Inventory inquiry</h3>
-        <div class="fields"><label>Full name <input name="name" autocomplete="name" required placeholder="Your name"></label><label>Company <input name="company" autocomplete="organization" placeholder="Company name"></label><label>Email <input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label><label>Product category <select name="category" required><option value="">Select category</option><option>Apple products</option><option>Computers &amp; storage</option><option>Gaming</option><option>Smart home &amp; streaming</option><option>Cameras &amp; wearables</option><option>Home electronics</option><option>Mixed inventory</option><option>Other</option></select></label></div>
-        <label>Inventory details <textarea name="inventory" rows="4" required placeholder="Models, quantities, condition, asking price and location"></textarea></label>
-        <button class="button primary" type="submit">Prepare email inquiry &rarr;</button>
-        <p class="form-note" id="form-note" aria-live="polite">Opens a draft in your email app. Nothing is sent until you send it.</p><button type="button" id="copy" class="copy" hidden>Copy inquiry instead</button>
+        <div class="fields"><label>Full name <input name="name" maxlength="100" autocomplete="name" required placeholder="Your name"></label><label>Company <input name="company" maxlength="150" autocomplete="organization" placeholder="Company name"></label><label>Email <input name="email" type="email" maxlength="254" autocomplete="email" required placeholder="you@company.com"></label><label>Product category <select name="category" required><option value="">Select category</option><option>Apple products</option><option>Computers &amp; storage</option><option>Gaming</option><option>Smart home &amp; streaming</option><option>Cameras &amp; wearables</option><option>Home electronics</option><option>Mixed inventory</option><option>Other</option></select></label></div>
+        <label>Inventory details <textarea name="inventory" maxlength="4000" rows="4" required placeholder="Models, quantities, condition, asking price and location"></textarea></label>
+        <div hidden aria-hidden="true"><label>Leave this field blank<input name="website" autocomplete="off" tabindex="-1"></label></div>
+        <button class="button primary" type="submit">Send inventory inquiry &rarr;</button>
+        <p class="form-note" id="form-note" aria-live="polite">Your inquiry will be sent directly to our team.</p><button type="button" id="copy" class="copy" hidden>Copy inquiry instead</button>
+      <noscript><p class="form-note">Please enable JavaScript or email us directly at <a href="mailto:nextupllc029@gmail.com">nextupllc029@gmail.com</a>.</p></noscript>
       </form>
     </div>
   </section>
