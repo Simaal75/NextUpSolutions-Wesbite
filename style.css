@@ -124,3 +124,7 @@ body { background:#fcfaf7; }
 form { background:#fffdf8; }
 footer { background:#e3d7f5; }
 @media(max-width:650px) { .buy-item:nth-child(even) { background:#faf6ff; } }
+
+#quote-form .button:disabled { opacity:.65; cursor:wait; }
+#quote-form .form-note[data-state='success'] { color:#236847; font-weight:600; }
+#quote-form .form-note[data-state='error'] { color:#99352c; }
